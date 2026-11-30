@@ -456,9 +456,3 @@ Os três principais pares confundidos permaneceram relacionados às semelhanças
 ## 10. Referências
 
 HELBER, P.; BISCHKE, B.; DENGEL, A.; BORTH, D. EuroSAT: A Novel Dataset and Deep Learning Benchmark for Land Use and Land Cover Classification. *IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing*, v. 12, n. 7, p. 2217–2226, 2019. DOI: 10.1109/JSTARS.2019.2918242. Repositório: https://github.com/phelber/EuroSAT.
-
-PYTORCH. *PyTorch Documentation*. Disponível em: https://docs.pytorch.org/docs/stable/.
-
-TORCHVISION. *EuroSAT Dataset*. Disponível em: https://docs.pytorch.org/vision/stable/generated/torchvision.datasets.EuroSAT.html.
-
-SCIKIT-LEARN. *Model evaluation: quantifying the quality of predictions*. Disponível em: https://scikit-learn.org/stable/modules/model_evaluation.html.
